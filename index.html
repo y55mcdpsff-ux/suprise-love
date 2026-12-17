@@ -1,1 +1,91 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ليك إنت بس ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;padding:25px 16px;
+display:flex;align-items:center;justify-content:center;
+font-family:Tahoma,Arial,sans-serif;
+background:linear-gradient(145deg,#ffe1eb,#fff0f4,#f9d5e3);
+color:#71364d;text-align:center
+}
+.card{
+width:100%;max-width:560px;background:#fffafc;
+padding:30px 22px;border-radius:25px;
+box-shadow:0 12px 40px #b85b7b30
+}
+.heart{font-size:48px}
+h1{color:#b94d75}
+p{line-height:2;font-size:17px}
+input{
+width:100%;padding:15px;border:1px solid #e6a9bf;
+border-radius:13px;font-size:18px;text-align:center;
+margin:12px 0;color:#71364d
+}
+button{
+background:#bd527a;color:white;border:0;
+padding:14px 28px;border-radius:13px;
+font-size:17px;cursor:pointer
+}
+#message{display:none;text-align:right}
+.letter{white-space:pre-line;line-height:2.1}
+</style>
+</head>
+<body>
+<div class="card">
+<section id="lock">
+<div class="heart">🧸❤️</div>
+<h1>استنى استنى… دي ليك إنت بس!</h1>
+<p>في مفاجأة صغيرة مستنياك 🥹</p>
+<p>تلميح كلمة السر: أول تاريخ اتقابلنا فيه ❤️</p>
+<input id="password" type="password" placeholder="اكتب كلمة السر">
+<button onclick="unlock()">افتح مفاجأتك ❤️</button>
+<p id="error" style="color:#c0395b;display:none">مش هي دي كلمة السر، جرّب تاني يا حبيبي ❤️</p>
+</section>
+
+<section id="message">
+<div class="heart">❤️</div>
+<h1>إلى الشخص اللي ربنا عوضني بيه</h1>
+<div class="letter">
+❤️ إلى الشخص اللي ربنا عوضني بيه عن كل حاجة وحشة…
+
+يمكن أنا مش متخيله الصدفه اللي جمعتنا ببعض ومعرفش اتكلمنا ازاي ولا جيتلي منين، بس عمري ما هنسى إحساسي في يوم كنت نايمة زعلانة وبعيط، وكان كل اللي نفسي فيه إن ربنا يعوضني بشخص حنين، يحبني ويخاف على زعلي ويكون ليا أمان وسند… وسبحان الله، ربنا عوضني بيك إنت. ❤️
+
+أنا مبسوطة بيك أوي، ومبسوطة بكل خطوة بتاخدها عشاني، وبكل حاجة بتعملها علشان تشوفني مبسوطة. يمكن مش بعرف أوصفلك قد إيه الحاجات الصغيرة دي بتفرق معايا، بس صدقني أنا شايفة كل حاجة ومقدّرة كل حاجة.
+
+بحبك، ومبحبش قدك، ومش عايزة غيرك. إنت بقيت جزء من يومي وتفكيري ودعواتي، وبقيت الشخص اللي نفسي أحكيله كل حاجة، وأشاركه كل لحظة حلوة ووحشة.
+
+نفسي ييجي اليوم اللي نبطل فيه نحلم إننا نكون مع بعض، ونصحى نلاقي نفسنا في بيت واحد، نبدأ يومنا سوا وننام وإحنا مطمنين إننا لبعض. نفسي نتجوز أوي، وأعيش معاك كل التفاصيل اللي بنحلم بيها، وأكون ليك الزوجة والحبيبة والصاحبة والسند.
+
+أنا مش مستنية منك تكون مثالي، أنا بحبك إنت بكل تفاصيلك، وبحب محاولاتك عشاني، وبحب إننا نفضل نختار بعض كل يوم.
+
+ولو رجع بيا الزمن واختار من الأول، هدعي ربنا يرزقني بيك تاني وتالت، لأنك من أجمل الحاجات اللي حصلتلي.
+
+ربنا يخليك ليا، ويجمعنا في الحلال على خير، ويكتب لنا أيام أحلى من كل اللي بنحلم بيه، وما يحرمنيش من ضحكتك ولا وجودك ولا حنيتك.
+
+بحبك يا أجمل عوض، ويا رب تكون دي أول حكاية في عمر طويل لينا سوا. 🥹❤️
+
+Forever yours ♡
+</div>
+</section>
+</div>
+
+<script>
+function unlock(){
+const value=document.getElementById('password').value.replace(/[\/-]/g,'').trim();
+if(value==='25102026'){
+document.getElementById('lock').style.display='none';
+document.getElementById('message').style.display='block';
+}else{
+document.getElementById('error').style.display='block';
+}
+}
+</script>
+</body>
+</html>
+
